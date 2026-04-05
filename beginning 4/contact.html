@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicons/favicon-16x16.png">
+    <link rel="manifest" href="images/favicons/site.webmanifest">
+    <title>Contact Purrfect Vibes</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="contact">
+
+    <header>
+        <div class="container">
+            <a href="index.html"><img src="images/logo.png" alt="logo"></a>
+
+            <input type="checkbox" class="navToggler" id="navToggler">
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li>
+                        <a href="features.html">Features</a>
+                        <ul class="sub-menu">
+                            <li><a href="features.html#cat-care">Cat Care</a></li>
+                            <li><a href="features.html#quizzes">Quizzes</a></li>
+                            <li><a href="features.html#community">Community</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="community.html">Community</a></li>
+                    <li><a href="contact.html" class="button">Contact</a></li>
+                </ul>
+            </nav>
+
+            <label for="navToggler" class="navTogglerMenu" name="navToggler">
+                <img src="images/menu.svg" class="menuOpen" alt="menu">
+                <img src="images/x.svg" class="menuClose" alt="close">
+            </label>
+        </div>
+    </header>
+
+    <main class="contact-page">
+        <section class="container contact-layout">
+            <aside class="contact-sidebar">
+                <address>
+                    <em>Purrfect Vibes HQ</em><br>
+                    123 Whisker Lane<br>
+                    Meowtown, CA 90210<br>
+                    (555) 867-5309
+                </address>
+            </aside>
+
+            <section class="contact-form-area">
+                <h2>Contact Us</h2>
+                <p class="contact-note"><em>Note: Fields highlighted in red are required.</em></p>
+
+                <form action="#" method="post" class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="first-name">First Name:</label>
+                            <input type="text" id="first-name" name="first-name" placeholder="First Name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="last-name">Last Name:</label>
+                            <input type="text" id="last-name" name="last-name" placeholder="Last Name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="organization">Organization (if any):</label>
+                            <input type="text" id="organization" name="organization" placeholder="Optional">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number:</label>
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                placeholder="555-555-5555"
+                                required
+                                pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@domain.com"
+                            required
+                            pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$">
+                    </div>
+
+                    <div class="form-row options-row">
+                        <fieldset class="option-group">
+                            <legend>Feline Interests:</legend>
+
+                            <label><input type="checkbox" name="interest" value="wellness"> Cat Wellness</label>
+                            <label><input type="checkbox" name="interest" value="training"> Cat Training</label>
+                            <label><input type="checkbox" name="interest" value="adoption"> Cat Adoption</label>
+                        </fieldset>
+
+                        <fieldset class="option-group">
+                            <legend>Your Cat's Lifestyle:</legend>
+
+                            <label><input type="radio" name="lifestyle" value="indoor"> Indoor Cat</label>
+                            <label><input type="radio" name="lifestyle" value="outdoor"> Outdoor Cat</label>
+                            <label><input type="radio" name="lifestyle" value="both"> Both</label>
+                        </fieldset>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cat-count">How many cats do you have?</label>
+                        <select id="cat-count" name="cat-count">
+                            <option>None</option>
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                            <option>5 or more</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="hear-about">How did you hear about Purrfect Vibes?</label>
+                        <select id="hear-about" name="hear-about" multiple size="2">
+                            <option>Social Media</option>
+                            <option>Friend/Family</option>
+                            <option>Search Engine</option>
+                            <option>Blog Post</option>
+                            <option>Community Event</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Questions or Purrs?</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Share your thoughts with us!"></textarea>
+                    </div>
+
+                    <input type="submit" value="SUBMIT TO PURRFECT VIBES" class="submit-btn">
+                </form>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-social">
+            <a href="#"><img src="images/facebook.svg" alt="Facebook"></a>
+            <a href="#"><img src="images/instagram.svg" alt="Instagram"></a>
+            <a href="#"><img src="images/youtube.svg" alt="Youtube"></a>
+        </div>
+        <p>
+            Contact Us<br>
+            Purrfect Vibes<br>
+            123 Whisker Lane<br>
+            Catopia City, CA 90210<br>
+            Tel. (800) PURR-VIBES (800-787-7842)<br>
+        </p>
+    </footer>
+</body>
+</html>
